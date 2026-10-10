@@ -1,0 +1,12 @@
+{
+  "name": "web-design-react18-charts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference dependency manifest; install only packages needed by the target project.",
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@tremor/react": "3.18.7",
+    "@visx/visx": "4.0.0"
+  }
+}

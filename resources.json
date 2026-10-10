@@ -1,0 +1,447 @@
+[
+  {
+    "name": "GSAP",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://gsap.com/docs/v3/"
+  },
+  {
+    "name": "ScrollTrigger demoları",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://codepen.io/collection/DkvGzg"
+  },
+  {
+    "name": "Three.js",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://threejs.org/examples/"
+  },
+  {
+    "name": "Three.js Journey",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://threejs-journey.com/"
+  },
+  {
+    "name": "React Three Fiber",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://docs.pmnd.rs/react-three-fiber"
+  },
+  {
+    "name": "Drei",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://github.com/pmndrs/drei"
+  },
+  {
+    "name": "Lenis",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://github.com/darkroomengineering/lenis"
+  },
+  {
+    "name": "Framer Motion / Motion",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://motion.dev/"
+  },
+  {
+    "name": "Codrops",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://tympanus.net/codrops/"
+  },
+  {
+    "name": "Awwwards",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://www.awwwards.com/"
+  },
+  {
+    "name": "Godly",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://godly.website/"
+  },
+  {
+    "name": "Minimal Gallery",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://minimal.gallery/"
+  },
+  {
+    "name": "shadcn/ui",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://ui.shadcn.com/"
+  },
+  {
+    "name": "Blocks",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://ui.shadcn.com/blocks"
+  },
+  {
+    "name": "Magic UI",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://magicui.design/"
+  },
+  {
+    "name": "Aceternity UI",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://ui.aceternity.com/"
+  },
+  {
+    "name": "Cult UI",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://www.cult-ui.com/"
+  },
+  {
+    "name": "Tremor",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://tremor.so/"
+  },
+  {
+    "name": "Origin UI",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://originui.com/"
+  },
+  {
+    "name": "Tailwind UI",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://tailwindui.com/"
+  },
+  {
+    "name": "HyperUI",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://hyperui.dev/"
+  },
+  {
+    "name": "Flowbite",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://flowbite.com/"
+  },
+  {
+    "name": "Mantine",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://mantine.dev/"
+  },
+  {
+    "name": "Radix",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://www.radix-ui.com/"
+  },
+  {
+    "name": "Refine",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://refine.dev/"
+  },
+  {
+    "name": "React Admin",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://marmelab.com/react-admin/"
+  },
+  {
+    "name": "Recharts",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://recharts.org/"
+  },
+  {
+    "name": "Visx",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://airbnb.io/visx/"
+  },
+  {
+    "name": "Observable Plot",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://observablehq.com/plot/"
+  },
+  {
+    "name": "ECharts",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://echarts.apache.org/"
+  },
+  {
+    "name": "Vercel Templates",
+    "category": "3. Hazır Şablon / Boilerplate",
+    "url": "https://vercel.com/templates"
+  },
+  {
+    "name": "Next.js Commerce",
+    "category": "3. Hazır Şablon / Boilerplate",
+    "url": "https://github.com/vercel/commerce"
+  },
+  {
+    "name": "Astro Themes",
+    "category": "3. Hazır Şablon / Boilerplate",
+    "url": "https://astro.build/themes/"
+  },
+  {
+    "name": "Open SaaS",
+    "category": "3. Hazır Şablon / Boilerplate",
+    "url": "https://opensaas.sh/"
+  },
+  {
+    "name": "Next SaaS Starter",
+    "category": "3. Hazır Şablon / Boilerplate",
+    "url": "https://github.com/nextjs/saas-starter"
+  },
+  {
+    "name": "Shadcn Admin",
+    "category": "3. Hazır Şablon / Boilerplate",
+    "url": "https://github.com/satnaing/shadcn-admin"
+  },
+  {
+    "name": "Medusa",
+    "category": "3. Hazır Şablon / Boilerplate",
+    "url": "https://medusajs.com/"
+  },
+  {
+    "name": "Refactoring UI",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://www.refactoringui.com/"
+  },
+  {
+    "name": "Laws of UX",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://lawsofux.com/"
+  },
+  {
+    "name": "Checklist Design",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://www.checklist.design/"
+  },
+  {
+    "name": "Mobbin",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://mobbin.com/"
+  },
+  {
+    "name": "Page Flows",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://pageflows.com/"
+  },
+  {
+    "name": "SaaS Landing Page",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://saaslandingpage.com/"
+  },
+  {
+    "name": "Landingfolio",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://www.landingfolio.com/"
+  },
+  {
+    "name": "Fontshare",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://www.fontshare.com/"
+  },
+  {
+    "name": "Google Fonts",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://fonts.google.com/"
+  },
+  {
+    "name": "Realtime Colors",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://www.realtimecolors.com/"
+  },
+  {
+    "name": "Huemint",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://huemint.com/"
+  },
+  {
+    "name": "Phosphor",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://phosphoricons.com/"
+  },
+  {
+    "name": "Lucide",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://lucide.dev/"
+  },
+  {
+    "name": "Unsplash",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://unsplash.com/"
+  },
+  {
+    "name": "Pexels",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://www.pexels.com/"
+  },
+  {
+    "name": "Poly Pizza",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://poly.pizza/"
+  },
+  {
+    "name": "Sketchfab",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://sketchfab.com/features/free-3d-models"
+  },
+  {
+    "name": "Khronos glTF Samples",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Assets"
+  },
+  {
+    "name": "Spline",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://spline.design/"
+  },
+  {
+    "name": "Poly Haven",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://polyhaven.com/"
+  },
+  {
+    "name": "ambientCG",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://ambientcg.com/"
+  },
+  {
+    "name": "unDraw",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://undraw.co/"
+  },
+  {
+    "name": "Storyset",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://storyset.com/"
+  },
+  {
+    "name": "Open Doodles",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://www.opendoodles.com/"
+  },
+  {
+    "name": "Shots.so",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://shots.so/"
+  },
+  {
+    "name": "Mockuuups",
+    "category": "5. Assets — Görsel, 3D, illüstrasyon",
+    "url": "https://mockuuups.studio/"
+  },
+  {
+    "name": "awesome-design-systems",
+    "category": "6. Awesome listeleri — Toplu kaynaklar",
+    "url": "https://github.com/alexpate/awesome-design-systems"
+  },
+  {
+    "name": "awesome-creative-coding",
+    "category": "6. Awesome listeleri — Toplu kaynaklar",
+    "url": "https://github.com/terkelg/awesome-creative-coding"
+  },
+  {
+    "name": "awesome-threejs",
+    "category": "6. Awesome listeleri — Toplu kaynaklar",
+    "url": "https://github.com/AxiomeCG/awesome-threejs"
+  },
+  {
+    "name": "awesome-tailwindcss",
+    "category": "6. Awesome listeleri — Toplu kaynaklar",
+    "url": "https://github.com/aniftyco/awesome-tailwindcss"
+  },
+  {
+    "name": "awesome-dashboard",
+    "category": "6. Awesome listeleri — Toplu kaynaklar",
+    "url": "https://github.com/obazoud/awesome-dashboard"
+  },
+  {
+    "name": "awesome-react-components",
+    "category": "6. Awesome listeleri — Toplu kaynaklar",
+    "url": "https://github.com/brillout/awesome-react-components"
+  },
+  {
+    "name": "public-apis",
+    "category": "6. Awesome listeleri — Toplu kaynaklar",
+    "url": "https://github.com/public-apis/public-apis"
+  },
+  {
+    "name": "anthropics/skills",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "awesome-claude-skills",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://github.com/hesreallyhim/awesome-claude-skills"
+  },
+  {
+    "name": "awesome-claude-code",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code"
+  },
+  {
+    "name": "shadcn MCP",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://ui.shadcn.com/docs/mcp"
+  },
+  {
+    "name": "Figma MCP",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://help.figma.com/hc/en-us/articles/32132100833559"
+  },
+  {
+    "name": "Context7 MCP",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://github.com/upstash/context7"
+  },
+  {
+    "name": "21st.dev",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://21st.dev/"
+  },
+  {
+    "name": "MCP kurulumu",
+    "category": "7. Claude Code skill'leri ve MCP",
+    "url": "https://21st.dev/mcp"
+  },
+  {
+    "name": "Frontend Design",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+  },
+  {
+    "name": "Algorithmic Art",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art"
+  },
+  {
+    "name": "Canvas Design",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
+  },
+  {
+    "name": "Theme Factory",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
+  },
+  {
+    "name": "Codrops Noise Transition",
+    "category": "9. Shader ve komponent referansları",
+    "url": "https://github.com/mohAmineBrs/codrops-noise-transition/"
+  },
+  {
+    "name": "21st.dev galeri komponentleri",
+    "category": "9. Shader ve komponent referansları",
+    "url": "https://21st.dev/community/components/s/gallery"
+  },
+  {
+    "name": "21st.dev kullanım koşulları",
+    "category": "9. Shader ve komponent referansları",
+    "url": "https://21st.dev/terms"
+  },
+  {
+    "name": "Cult UI 3D Carousel",
+    "category": "9. Shader ve komponent referansları",
+    "url": "https://21st.dev/@cult-ui/components/3d-carousel"
+  },
+  {
+    "name": "3D Parallax Unfurling Gallery",
+    "category": "9. Shader ve komponent referansları",
+    "url": "https://21st.dev/@piyushxdev/components/3d-parallax-unfurling-gallery"
+  },
+  {
+    "name": "Open SaaS kaynak deposu",
+    "category": "9. Shader ve komponent referansları",
+    "url": "https://github.com/wasp-lang/open-saas"
+  },
+  {
+    "name": "Medusa resmi Next.js starter",
+    "category": "9. Shader ve komponent referansları",
+    "url": "https://github.com/medusajs/medusa-starter-default"
+  }
+]
