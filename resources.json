@@ -443,5 +443,50 @@
     "name": "Medusa resmi Next.js starter",
     "category": "9. Shader ve komponent referansları",
     "url": "https://github.com/medusajs/medusa-starter-default"
+  },
+  {
+    "name": "Impeccable",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+    "name": "Taste Skill",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+    "name": "Hallmark",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/Nutlope/hallmark"
+  },
+  {
+    "name": "Site Clone",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/cth9191/site-clone"
+  },
+  {
+    "name": "Awesome DESIGN.md",
+    "category": "4. Tasarım Sistemi & Tasarım Bilgisi",
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "React Bits",
+    "category": "2. UI Komponent & Dashboard",
+    "url": "https://github.com/DavidHDev/react-bits"
+  },
+  {
+    "name": "Oil Motion",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://github.com/oil-oil/oil-motion"
+  },
+  {
+    "name": "Blender to Web",
+    "category": "1. Scroll / 3D / Animasyon",
+    "url": "https://github.com/cth9191/blender-to-web"
+  },
+  {
+    "name": "Awwwards + Jury",
+    "category": "8. Web tasarımı skill kaynakları",
+    "url": "https://github.com/juliobsz/skills"
   }
 ]
