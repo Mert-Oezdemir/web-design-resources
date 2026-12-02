@@ -11,6 +11,8 @@ Bağlantılar, araçlar, tasarım bilgisi ve skill referansları. Açıklamalar 
 - [Framer Motion / Motion](https://motion.dev/) — React animasyon.
 - [Codrops](https://tympanus.net/codrops/) — efektlerin kaynak kodlu demoları, geniş arşiv.
 - [Awwwards](https://www.awwwards.com/) / [Godly](https://godly.website/) / [Minimal Gallery](https://minimal.gallery/) — ilham arşivleri.
+- [Oil Motion](https://github.com/oil-oil/oil-motion) — Video/kare dizisini scroll, imleç, drag veya dokunmaya bağlayan ajan iş akışı. CSS/SVG ile çözülen basit animasyonlarda gerekmez; medya boyutu, mobil performans ve dış üretim maliyetini kontrol et.
+- [Blender to Web](https://github.com/cth9191/blender-to-web) — Blender Python/.blend → GLB → Three.js etkileşimi için skill ve çalıştırılabilir örnek. Tek tık dönüştürücü değildir; Blender fiziği/ışığı web'e otomatik taşınmaz. Önce küçük GLB ve statik fallback doğrula.
 
 ## 2. UI Komponent & Dashboard
 
@@ -22,6 +24,7 @@ Bağlantılar, araçlar, tasarım bilgisi ve skill referansları. Açıklamalar 
 - [Mantine](https://mantine.dev/), [Radix](https://www.radix-ui.com/) — kütüphane seviyesinde.
 - [Refine](https://refine.dev/), [React Admin](https://marmelab.com/react-admin/) — tam admin panel iskeleti.
 - [Recharts](https://recharts.org/), [Visx](https://airbnb.io/visx/), [Observable Plot](https://observablehq.com/plot/), [ECharts](https://echarts.apache.org/) — grafikler.
+- [React Bits](https://github.com/DavidHDev/react-bits) — React animasyonları, arka planlar ve bileşenler; JS/TS, CSS/Tailwind seçenekleri. Yalnız gerekli bileşeni seç, sürüm ve lisansını (MIT + Commons Clause) kontrol et.
 
 ## 3. Hazır Şablon / Boilerplate
 
@@ -40,6 +43,7 @@ Bağlantılar, araçlar, tasarım bilgisi ve skill referansları. Açıklamalar 
 - [Page Flows](https://pageflows.com/), [SaaS Landing Page](https://saaslandingpage.com/), [Landingfolio](https://www.landingfolio.com/) — akış ve sayfa ilhamı.
 - [Fontshare](https://www.fontshare.com/), [Google Fonts](https://fonts.google.com/) — font; [Realtime Colors](https://www.realtimecolors.com/), [Huemint](https://huemint.com/) — palet.
 - [Phosphor](https://phosphoricons.com/), [Lucide](https://lucide.dev/) — ikon.
+- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — Gerçek web sitelerinden analiz edilen DESIGN.md örnekleri ([getdesign.md](https://getdesign.md/)). Renk, tipografi ve bileşen kararları için referans; mevcut DESIGN.md üzerine yazma.
 
 ## 5. Assets — Görsel, 3D, illüstrasyon
 
@@ -74,6 +78,11 @@ Bağlantılar, araçlar, tasarım bilgisi ve skill referansları. Açıklamalar 
 - [Canvas Design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) — statik görsel tasarımı.
 - [Theme Factory](https://github.com/anthropics/skills/tree/main/skills/theme-factory) — renk ve tipografi temaları.
 - [Creative WebGL](skills/creative-webgl/SKILL.md) — Three.js, shader ve scroll animasyonu için genel uygulama rehberi.
+- [Impeccable](https://github.com/pbakaus/impeccable) — Mevcut arayüzü hedefli iyileştiren ajan skill'i; `critique`, `audit`, `polish` ve tarayıcıda öğe seçerek varyant deneme (`live`). Var olan PRODUCT.md/DESIGN.md ve tokenları koru; önce küçük bir bileşende dene.
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) — Profesyonel frontend tasarımı, tutarlı tipografi, gerçek tarayıcı kontrolü ve tasarım dili. Mevcut projede önce mevcut stilleri analiz et; yeni bir tasarım sistemi dayatma. Kaynak skill adı `design-taste-frontend`.
+- [Hallmark](https://github.com/Nutlope/hallmark) — 50 hazır tema veya özel tasarım; `redesign` ve `audit` ile mevcut sayfayı değerlendirme. Tema yalnızca görsel dil referansıdır; içerik ve işlevi koru.
+- [Site Clone](https://github.com/cth9191/site-clone) — Claude Code için tarayıcıyla DOM/CSS ve GPU efektlerini inceleme, TEARDOWN.md ve görsel fark kontrolü. Öncelik `--analyze-only`; yalnızca yetkili siteleri incele, başkasının marka/varlık/kodunu izinsiz kopyalama.
+- [Awwwards + Jury](https://github.com/juliobsz/skills) — `/awwwards` tasarım üretimi, `/jury` görsel/UX değerlendirme. Gerçek Awwwards ödülü veya resmî jüri garantisi değildir; mevcut site için yalnız denetimle başla.
 
 ## 9. Shader ve komponent referansları
 
